@@ -1,0 +1,53 @@
+* {
+  padding: 0;
+  margin: 0;
+  box-sizing: border-box;
+}
+
+body {
+  padding: 2rem 0;
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+
+}
+
+.gradient-text {
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  -webkit-background-clip: text;
+  /* Pour Chrome, Safari */
+  -webkit-text-fill-color: transparent;
+  /* rend le texte transparent pour montrer le background */
+
+}
+
+
+
+.w-80 {
+  width: 80%;
+  margin: auto;
+}
+
+.w-50 {
+  width: 50%;
+}
+
+.w-100 {
+  width: 100%;
+}
+
+.button1 {
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+}
+
+.button1:hover {
+  background: linear-gradient(135deg, #764ba2 0%, #667eea 100%);
+  width: 100%;
+}
+
+.input1::placeholder {
+  color: grey;
+  opacity: 0.6;
+}
+
+
+
+/*# sourceMappingURL=style.css.map */
